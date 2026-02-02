@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+scrapy
+zenrows
+# urllib3<2 is sometimes needed for older SSL support, but try without it first
